@@ -3,7 +3,7 @@
 
 package:
   name: r-vayr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 45fc79d943fc83eece434abba427f28def20b85aceb58993aea7b6b0fc11d094
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
